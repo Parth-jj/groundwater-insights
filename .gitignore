@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+/dist/
+/build/
+/.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Static analysis caches
+.eslintcache
+.stylelintcache
+/.cache/
+
+# Env files
+.env
+.env.*.local
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testing/coverage
+coverage/
+
+# Misc
+.turbo/
+*.local
